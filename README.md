@@ -1,6 +1,6 @@
 # Bruma for Horizon
 
-**[Download bruma.hmod](https://github.com/Mauroleki/Bruma-Horizon/raw/refs/heads/main/bruma.hmod)** · [English setup](#quick-start) · [Guía en español](#guía-en-español)
+**[Download bruma.hmod](https://github.com/Mauroleki/Bruma-Horizon/raw/refs/heads/main/bruma.hmod)** · [Installation (English)](#installation-english) · [Instalación (Español)](#instalación-español)
 
 Bruma is an in-game resource browser for Horizon, written in Rust. I built it to bring the experience of DeDiamondPro’s [Resourcify](https://github.com/DeDiamondPro/Resourcify) to Horizon. Press **F8** to browse Horizon mods, explore shaders and packs, preview screenshots, and check for updates. The interface is currently in Spanish.
 
@@ -16,36 +16,41 @@ Bruma is an in-game resource browser for Horizon, written in Rust. I built it to
 
 *Captured in Bruma 0.3.0. Click any screenshot for the full image. Project artwork belongs to the respective creators.*
 
-## Quick start
+## Installation (English)
 
-**Bruma 0.3.1** supports Windows x64, Horizon 26.4.1 nightly `0342a42` and Horizon Launcher 0.2.138. Other builds may require a different SDK.
+**Bruma 0.3.1** · Windows x64 · Horizon 26.4.1 nightly `0342a42` · Horizon Launcher 0.2.138 · API 0.2
 
-1. Close the game and back up your worlds. Move older copies of Bruma out of both mod folders.
-2. Download [bruma.hmod](https://github.com/Mauroleki/Bruma-Horizon/raw/refs/heads/main/bruma.hmod) and put it in `%APPDATA%\horizon\horizon-native-mods\` without extracting it. For a custom instance, use its own game folder.
-3. Enable **Bruma** in the launcher’s installed mods list. Horizon compiles it locally and may ask to download Rust and the SDK. Native mods run with your Windows account’s permissions. Review the source inside the package before enabling it.
-4. Launch the game. Open **Bruma** from the title or pause menu, or press **F8** while playing. Use **Ctrl+F** to search and **Esc** to go back.
+**Language:** Bruma’s menus and messages are in Spanish. With Horizon in English, the F8 shortcut appears as **Open Bruma catalog** in Controls. Project descriptions stay in their original language.
 
-For shaders, resource packs and data packs, you can browse Modrinth. The **Mods** tab uses Horizon’s catalog. Restart the client after installing a mod. For data packs, return to the title screen and select a closed local world.
+1. **Close the game** and back up your worlds. If you’re upgrading, move older copies of Bruma out of both `horizon-mods` and `horizon-native-mods`. Leave your other mods in place.
+2. **[Download bruma.hmod](https://github.com/Mauroleki/Bruma-Horizon/raw/refs/heads/main/bruma.hmod)** and do not extract it. The package includes the Rust source code, assets, license and dependency lockfile. Horizon compiles it locally.
+3. **Open the game folder.** For the default instance, press **Win + R**, paste `%APPDATA%\horizon` and press **Enter**. For a custom instance, open its game folder instead.
+4. **Place the file** in `horizon-native-mods`. Create the folder if it’s missing. You should have one copy at `horizon-native-mods\bruma.hmod`.
+5. **Enable Bruma** in Horizon Launcher. Select the instance and build `0342a42`, then turn on **Bruma** in the installed mods list. The launcher may ask to download Rust and the SDK. Native mods run with your Windows account’s permissions, so review the included source and dependencies before granting access.
+6. **Launch Horizon** and wait for compilation to finish. Look for **Bruma** at the top left of the title screen, or press **F8** in a world. Use **Ctrl+F** to search and **Esc** to go back.
 
-## Guía en español
+**If Bruma doesn’t appear**, check the instance, folder and mod toggle. If the launcher reports an SDK mismatch, select build `0342a42` or use a Bruma release made for your build.
 
-Buscá e instalá mods, shaders y paquetes de recursos desde el juego. Abrí Bruma con **F8** o desde el menú de pausa.
+Browse Modrinth for shaders, resource packs and data packs. The **Mods** tab uses Horizon’s catalog. Restart the client after installing a mod. For data packs, return to the title screen and select a closed local world.
 
-**[Descargar bruma.hmod](https://github.com/Mauroleki/Bruma-Horizon/raw/refs/heads/main/bruma.hmod)** · Windows x64 · Horizon 26.4.1 · nightly `0342a42`
+## Instalación (Español)
 
-En la versión 0.3.1, la búsqueda local reconoce vocales con o sin tilde. Por ejemplo, «oceano» encuentra «Océano». Al ordenar por relevancia en Horizon, el título exacto aparece antes que los títulos que empiezan igual.
+**Bruma 0.3.1** · Windows x64 · Horizon 26.4.1 nightly `0342a42` · Horizon Launcher 0.2.138 · API 0.2
 
-Mod nativo de cliente en Rust para Windows x64. Para Horizon 26.4.1, nightly `0342a42`, API 0.2 y launcher 0.2.138. El archivo `bruma.hmod` contiene el código fuente, los recursos, la licencia y el bloqueo de dependencias. Horizon lo compila con su propio Rust. No hay una aplicación que abrir por separado.
+**Idioma:** Los menús y avisos de Bruma están en español. Si usas Horizon en inglés, el atajo F8 aparece como **Open Bruma catalog** en Controles. Las descripciones de los proyectos conservan su idioma original.
 
-## Instalación
+1. **Cierra el juego** y haz una copia de seguridad de tus mundos. Si vas a actualizar, mueve las copias anteriores de Bruma fuera de las carpetas `horizon-mods` y `horizon-native-mods`. Deja los demás mods en su sitio.
+2. **[Descarga bruma.hmod](https://github.com/Mauroleki/Bruma-Horizon/raw/refs/heads/main/bruma.hmod)** y consérvalo sin descomprimir. El paquete incluye el código fuente en Rust, los recursos, la licencia y el archivo de bloqueo de dependencias. Horizon lo compila en tu equipo.
+3. **Abre la carpeta del juego.** Para la instancia predeterminada, pulsa **Win + R**, pega `%APPDATA%\horizon` y pulsa **Enter**. Si usas otra instancia, abre su propia carpeta del juego.
+4. **Coloca el archivo** en `horizon-native-mods`. Crea la carpeta si falta. Debe quedar una sola copia en `horizon-native-mods\bruma.hmod`, sin descomprimir.
+5. **Activa Bruma** en Horizon Launcher. Selecciona la instancia y la compilación `0342a42`, luego activa **Bruma** en la lista de mods instalados. El launcher puede pedirte que descargues Rust y el SDK. Los mods nativos se ejecutan con los permisos de tu usuario de Windows. Revisa el código incluido y las dependencias antes de autorizarlos.
+6. **Inicia Horizon** y espera a que termine la compilación. Busca **Bruma** arriba a la izquierda en la pantalla de título o pulsa **F8** dentro de un mundo. Usa **Ctrl+F** para buscar y **Esc** para volver.
 
-1. Cierra el juego y respalda tus mundos. En la instancia predeterminada, revisa `%APPDATA%\horizon\horizon-mods\` y `%APPDATA%\horizon\horizon-native-mods\`. Si hay una copia anterior de Bruma, guárdala fuera de ambas carpetas. Conserva los demás mods, mundos y ajustes.
-2. Deja **un solo** `bruma.hmod` sin extraer en `%APPDATA%\horizon\horizon-native-mods\`. Crea la carpeta si falta. Para otra instancia usa su propia carpeta de juego.
-3. Abre Horizon Launcher, elige la instancia y su lista de mods instalados. Activa el interruptor local de **Bruma**. Un archivo copiado a mano puede aparecer apagado. Comprueba que esté seleccionada la compilación del 25 de diciembre de 2026, `0342a42`.
-4. El launcher puede pedir permiso de código nativo y la descarga de Rust y del SDK. Revisa el origen del mod y sus dependencias antes de decidir. El código nativo se compila y ejecuta con los derechos de tu usuario de Windows. Bruma no otorga permisos ni cambia esa preferencia.
-5. Inicia el juego desde el launcher y deja que termine la compilación. Comprueba que aparece **Bruma** arriba a la izquierda del título. Si el launcher informa de un SDK distinto, usa la versión indicada o vuelve a compilar una edición adaptada a esa versión. Cambiar solo el número del manifiesto no adapta el código.
+**Si Bruma no aparece**, revisa la instancia, la carpeta y el interruptor del mod. Si el launcher indica que el SDK es incompatible, selecciona la compilación `0342a42` o usa una versión de Bruma adaptada a tu compilación.
 
 ## Uso
+
+En la versión 0.3.1, la búsqueda local reconoce vocales con o sin tilde. Por ejemplo, «oceano» encuentra «Océano». Al ordenar por relevancia en Horizon, el título exacto aparece antes que los títulos que empiezan igual.
 
 - Abre Bruma desde el título, la pausa o **F8** durante la partida. La tecla se cambia en **Opciones → Controles → Asignación de teclas**. En un servidor el mundo sigue avanzando.
 - Esc vuelve un nivel. La rueda desplaza el panel bajo el puntero. Usa el buscador o Ctrl+F, las casillas y el desplegable de orden. El orden alfabético de Modrinth se aplica a los resultados cargados. Para ver versiones antiguas cambia el filtro del juego. Esto no elimina los controles de compatibilidad.
