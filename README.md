@@ -1,4 +1,33 @@
-# Bruma 0.3.1 para Horizon
+# Bruma for Horizon
+
+**[Download bruma.hmod](https://github.com/Mauroleki/Bruma-Horizon/raw/refs/heads/main/bruma.hmod)** · [English setup](#quick-start) · [Guía en español](#guía-en-español)
+
+Bruma is an in-game resource browser for Horizon, written in Rust. I built it to bring the experience of DeDiamondPro’s [Resourcify](https://github.com/DeDiamondPro/Resourcify) to Horizon. Press **F8** to browse Horizon mods, explore shaders and packs, preview screenshots, and check for updates. The interface is currently in Spanish.
+
+[![Bruma showing the Horizon shader catalog with category filters and installed and active shaders](screenshots/horizon-shaders.png)](screenshots/horizon-shaders.png)
+
+## Screenshots
+
+| Browse resource packs on Modrinth | Check a Horizon mod before installing |
+| --- | --- |
+| [![Modrinth resource packs filtered by game version and category](screenshots/resource-packs.png)](screenshots/resource-packs.png) | [![Zoom mod details, controls, author, and install button](screenshots/mod-details.png)](screenshots/mod-details.png) |
+| **Compare shader versions** | **Choose which updates to install** |
+| [![ReVespera VXPT shader versions with game compatibility and file sizes](screenshots/shader-versions.png)](screenshots/shader-versions.png) | [![Bruma showing available shader updates and selected projects](screenshots/updates.png)](screenshots/updates.png) |
+
+*Captured in Bruma 0.3.0. Click any screenshot for the full image. Project artwork belongs to the respective creators.*
+
+## Quick start
+
+**Bruma 0.3.1** supports Windows x64, Horizon 26.4.1 nightly `0342a42` and Horizon Launcher 0.2.138. Other builds may require a different SDK.
+
+1. Close the game and back up your worlds. Move older copies of Bruma out of both mod folders.
+2. Download [bruma.hmod](https://github.com/Mauroleki/Bruma-Horizon/raw/refs/heads/main/bruma.hmod) and put it in `%APPDATA%\horizon\horizon-native-mods\` without extracting it. For a custom instance, use its own game folder.
+3. Enable **Bruma** in the launcher’s installed mods list. Horizon compiles it locally and may ask to download Rust and the SDK. Native mods run with your Windows account’s permissions. Review the source inside the package before enabling it.
+4. Launch the game. Open **Bruma** from the title or pause menu, or press **F8** while playing. Use **Ctrl+F** to search and **Esc** to go back.
+
+For shaders, resource packs and data packs, you can browse Modrinth. The **Mods** tab uses Horizon’s catalog. Restart the client after installing a mod. For data packs, return to the title screen and select a closed local world.
+
+## Guía en español
 
 Buscá e instalá mods, shaders y paquetes de recursos desde el juego. Abrí Bruma con **F8** o desde el menú de pausa.
 
@@ -49,6 +78,3 @@ Con el juego cerrado, desactiva Bruma en el launcher y mueve el archivo fuera de
 ## Código y referencias
 
 Licencia MIT para el código de Bruma. Los recursos de cada proyecto pertenecen a sus autores y se consultan bajo demanda. La referencia de diseño es [Resourcify](https://github.com/DeDiamondPro/Resourcify). Consulta también el [SDK de Horizon](https://github.com/horizon-rust/horizon/tree/0342a42bd8279d6d5ba4b06ef6f3271b797f5667/docs/modding), el [catálogo oficial](https://playhorizon.dev/docs/mods) y la [API de búsqueda de Modrinth](https://docs.modrinth.com/api/operations/searchprojects/).
-
-
-
