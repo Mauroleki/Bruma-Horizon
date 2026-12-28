@@ -1,12 +1,23 @@
-# Bruma for Horizon
+# Bruma 0.4.0 for Horizon
 
-**[Download bruma.hmod](https://github.com/Mauroleki/Bruma-Horizon/raw/refs/heads/main/bruma.hmod)** · [Installation (English)](#installation-english) · [Instalación (Español)](#instalación-español)
+**[Download / Descargar bruma.hmod](https://github.com/Mauroleki/Bruma-Horizon/raw/refs/heads/main/bruma.hmod)** · [Installation (English)](#installation-english) · [Instalación (Español)](#instalación-español)
 
-Bruma is an in-game resource browser for Horizon, written in Rust. I built it to bring the experience of DeDiamondPro’s [Resourcify](https://github.com/DeDiamondPro/Resourcify) to Horizon. Press **F8** to browse Horizon mods, explore shaders and packs, preview screenshots, and check for updates. The interface is currently in Spanish.
+**English** · Press **F8** to browse Horizon mods, shaders, resource packs and data packs. Bruma is an independent Rust project inspired by [Resourcify](https://github.com/DeDiamondPro/Resourcify). The interface follows your game language.
+
+**Español** · Pulsa **F8** para explorar mods de Horizon, shaders, paquetes de recursos y paquetes de datos. Bruma es un proyecto independiente en Rust inspirado en Resourcify. La interfaz sigue el idioma del juego.
+
+## Screenshots / Capturas
+
+| English | Español |
+| --- | --- |
+| [![Bruma 0.4.0 showing shader search, filters and project cards in English](screenshots/0.4.0/catalog-en.png)](screenshots/0.4.0/catalog-en.png) | [![Bruma 0.4.0 con el buscador, filtros y catálogo de shaders en español](screenshots/0.4.0/catalog-es.png)](screenshots/0.4.0/catalog-es.png) |
+| [![Vanilla Horizon with English controls and the original project description](screenshots/0.4.0/project-en.png)](screenshots/0.4.0/project-en.png) | [![Ficha de Vanilla Horizon con los controles en español y la descripción original del autor](screenshots/0.4.0/project-es.png)](screenshots/0.4.0/project-es.png) |
+| [![Installation review in English with the source and file size](screenshots/0.4.0/confirm-en.png)](screenshots/0.4.0/confirm-en.png) | [![Confirmación de instalación en español con el origen y tamaño del archivo](screenshots/0.4.0/confirm-es.png)](screenshots/0.4.0/confirm-es.png) |
+
+<details>
+<summary>More screenshots from 0.3.0 / Más capturas de la versión 0.3.0</summary>
 
 [![Bruma showing the Horizon shader catalog with category filters and installed and active shaders](screenshots/horizon-shaders.png)](screenshots/horizon-shaders.png)
-
-## Screenshots
 
 | Browse resource packs on Modrinth | Check a Horizon mod before installing |
 | --- | --- |
@@ -16,11 +27,13 @@ Bruma is an in-game resource browser for Horizon, written in Rust. I built it to
 
 *Captured in Bruma 0.3.0. Click any screenshot for the full image. Project artwork belongs to the respective creators.*
 
+</details>
+
 ## Installation (English)
 
-**Bruma 0.3.1** · Windows x64 · Horizon 26.4.1 nightly `0342a42` · Horizon Launcher 0.2.138 · API 0.2
+**Bruma 0.4.0** · Windows x64 · Horizon 26.4.1 nightly `0342a42` · Horizon Launcher 0.2.144 · API 0.2
 
-**Language:** Bruma’s menus and messages are in Spanish. With Horizon in English, the F8 shortcut appears as **Open Bruma catalog** in Controls. Project descriptions stay in their original language.
+**Automatic language selection.** To switch languages, close Bruma, change the language in Horizon’s **Options → Language**, apply the change and reopen Bruma. Spanish variants use Spanish. English and other languages use English. Project descriptions and release notes stay in their original language.
 
 1. **Close the game** and back up your worlds. If you’re upgrading, move older copies of Bruma out of both `horizon-mods` and `horizon-native-mods`. Leave your other mods in place.
 2. **[Download bruma.hmod](https://github.com/Mauroleki/Bruma-Horizon/raw/refs/heads/main/bruma.hmod)** and do not extract it. The package includes the Rust source code, assets, license and dependency lockfile. Horizon compiles it locally.
@@ -35,9 +48,9 @@ Browse Modrinth for shaders, resource packs and data packs. The **Mods** tab use
 
 ## Instalación (Español)
 
-**Bruma 0.3.1** · Windows x64 · Horizon 26.4.1 nightly `0342a42` · Horizon Launcher 0.2.138 · API 0.2
+**Bruma 0.4.0** · Windows x64 · Horizon 26.4.1 nightly `0342a42` · Horizon Launcher 0.2.144 · API 0.2
 
-**Idioma:** Los menús y avisos de Bruma están en español. Si usas Horizon en inglés, el atajo F8 aparece como **Open Bruma catalog** en Controles. Las descripciones de los proyectos conservan su idioma original.
+**Idioma automático.** Para cambiar de idioma, cierra Bruma, elige el idioma en **Opciones → Idioma** de Horizon, aplica el cambio y vuelve a abrir Bruma. Todas las variantes de español usan español. Para inglés y otros idiomas se usa inglés. Las descripciones y notas de cada proyecto conservan el idioma original.
 
 1. **Cierra el juego** y haz una copia de seguridad de tus mundos. Si vas a actualizar, mueve las copias anteriores de Bruma fuera de las carpetas `horizon-mods` y `horizon-native-mods`. Deja los demás mods en su sitio.
 2. **[Descarga bruma.hmod](https://github.com/Mauroleki/Bruma-Horizon/raw/refs/heads/main/bruma.hmod)** y consérvalo sin descomprimir. El paquete incluye el código fuente en Rust, los recursos, la licencia y el archivo de bloqueo de dependencias. Horizon lo compila en tu equipo.
@@ -48,9 +61,16 @@ Browse Modrinth for shaders, resource packs and data packs. The **Mods** tab use
 
 **Si Bruma no aparece**, revisa la instancia, la carpeta y el interruptor del mod. Si el launcher indica que el SDK es incompatible, selecciona la compilación `0342a42` o usa una versión de Bruma adaptada a tu compilación.
 
+## Versions / Versiones
+
+- **[0.4.0](https://github.com/Mauroleki/Bruma-Horizon/raw/refs/heads/main/bruma.hmod)** · Automatic English and Spanish UI / Interfaz automática en inglés y español.
+- [0.3.1](https://github.com/Mauroleki/Bruma-Horizon/raw/9cada052451c71a1403d0a805a99d95cad728261/bruma.hmod) · Previous Spanish UI / Versión anterior en español.
+
+Keep only one copy of Bruma installed. / Conserva una sola copia de Bruma instalada.
+
 ## Uso
 
-En la versión 0.3.1, la búsqueda local reconoce vocales con o sin tilde. Por ejemplo, «oceano» encuentra «Océano». Al ordenar por relevancia en Horizon, el título exacto aparece antes que los títulos que empiezan igual.
+La búsqueda local reconoce vocales con o sin tilde. Por ejemplo, «oceano» encuentra «Océano». Al ordenar por relevancia en Horizon, el título exacto aparece antes que los títulos que empiezan igual.
 
 - Abre Bruma desde el título, la pausa o **F8** durante la partida. La tecla se cambia en **Opciones → Controles → Asignación de teclas**. En un servidor el mundo sigue avanzando.
 - Esc vuelve un nivel. La rueda desplaza el panel bajo el puntero. Usa el buscador o Ctrl+F, las casillas y el desplegable de orden. El orden alfabético de Modrinth se aplica a los resultados cargados. Para ver versiones antiguas cambia el filtro del juego. Esto no elimina los controles de compatibilidad.
@@ -71,7 +91,7 @@ En la versión 0.3.1, la búsqueda local reconoce vocales con o sin tilde. Por e
 
 - Bruma consulta el índice de Horizon y la API pública de Modrinth. Las instalaciones oficiales se hacen con el launcher de `%LOCALAPPDATA%\Programs\Horizon Launcher\`. La carpeta del cliente debe identificar una única instancia Horizon registrada.
 - Los shaders Iris y OptiFine son experimentales en Horizon. Para la versión más reciente se prefiere el launcher. Antes de instalar por primera vez puedes elegir otra versión compatible del shader en Modrinth. En ese caso Bruma comprueba origen, proyecto, versión, tamaño, SHA-512 y estructura del ZIP antes de instalarlo. Solo se actualiza con el gestor original. El tamaño de un ZIP directo está limitado a 128 MiB.
-- Los paquetes con funciones de otros mods y algunos datos pueden funcionar parcialmente. La interfaz está en español. Se conservan los títulos, imágenes, textos de autores, nombres de archivos y notas del proveedor en el idioma publicado.
+- Los paquetes con funciones de otros mods y algunos datos pueden funcionar parcialmente. Se conservan los títulos, imágenes, textos de autores, nombres de archivos y notas del proveedor en el idioma publicado.
 - CurseForge no está habilitado. El launcher lo anuncia como pendiente y Bruma no lleva una clave de acceso. Los mods se limitan al catálogo de Horizon. Bruma no ejecuta JAR de Fabric.
 - Las barras con porcentaje usan bytes medidos y el tamaño publicado. Cuando la operación oficial no expone esos datos, se indica la fase real. Si la instancia está ocupada, termina la operación que la bloquea y reintenta.
 - Si falta el índice local, pulsa **Recargar** con conexión. Los datos gestionados por el launcher quedan en `mod-browser.json`. Los ZIP directos y los paquetes de datos que Bruma verifica se registran en `bruma\instalados.json`. La caché de imágenes vive en memoria. Cerrar Bruma libera sus texturas.
